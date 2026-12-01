@@ -1,22 +1,22 @@
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=9900EF&center=false&vCenter=true&width=560&lines=Hi%2C+I+am+Maher+aka+MaherBtw!;Discord+Bot+Developer;Minecraft+Plugin+Developer;System+Administrator" alt="typing header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=9900EF&center=false&vCenter=true&width=560&lines=Hey+I+Am+MaherBtw;Discord+Bot+Developer;Minecraft+Plugin+Developer;System+Administrator" alt="Typing Header" />
 
-[![MaherBtw](https://img.shields.io/badge/MaherBtw-9900EF?style=flat&logo=github&logoColor=white)](https://github.com/MaherBtw) [![Profile Views](https://komarev.com/ghpvc/?username=MaherBtw&color=9900EF&style=flat-square&label=views)](https://github.com/MaherBtw)
+[![MaherBtw](https://img.shields.io/badge/MaherBtw-9900EF?style=flat&logo=github&logoColor=white)](https://github.com/MaherBtw) [![Profile Views](https://komarev.com/ghpvc/?username=MaherBtw&color=9900EF&style=flat-square&label=Views)](https://github.com/MaherBtw)
 <br/>
 
-Developer and system administrator building things for the Minecraft and Discord communities. I write plugins, bots, and the tools around them, and I'm always looking for something new to try in these ecosystems.
+Developer And System Administrator Building Things For The Minecraft And Discord Communities. I Write Plugins, Bots, And The Tools Around Them, And I'm Always Looking For Something New To Try In These Ecosystems.
 
-I enjoy taking an idea, turning it into something that actually works, and improving it as I go.
+I Enjoy Taking An Idea, Turning It Into Something That Actually Works, And Improving It As I Go.
 <br/>
 
 ## 🛠️ • What I Do:
 
-**Minecraft Plugin Development** → Java plugins for Spigot, Paper and Bukkit servers.
+**Minecraft Plugin Development** → Java Plugins For Spigot, Paper And Bukkit Servers.
 
-**Discord Bots** → bots written in Node.js (discord.js) and Python (discord.py).
+**Discord Bots** → Bots Written In Node.js (Discord.js) And Python (Discord.py).
 
-**System Administrator** → running and managing game servers through [Pterodactyl](https://pterodactyl.io) panel.
+**System Administrator** → Running And Managing Game Servers Through [Pterodactyl](https://pterodactyl.io) Panel.
 
-**Web Development** → websites and dashboards built with HTML and CSS.
+**Web Development** → Websites And Dashboards Built With HTML And CSS.
 <br/>
 
 ## 💻 • Technologies & Skills:
@@ -36,15 +36,15 @@ I enjoy taking an idea, turning it into something that actually works, and impro
 
 ### Minecraft
 [![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=flat-square&logo=spigotmc&logoColor=white)](https://www.spigotmc.org)
-[<img src="https://assets.papermc.io/brand/papermc_logo.min.svg" height="20" alt="PaperMC logo" />](https://papermc.io) [![Paper](https://img.shields.io/badge/Paper-444444?style=flat-square&logoColor=white)](https://papermc.io)
-[<img src="https://raw.githubusercontent.com/selfhst/icons/main/png/bukkit.png" height="20" alt="Bukkit logo" />](https://bukkit.org) [![Bukkit](https://img.shields.io/badge/Bukkit-F5A623?style=flat-square&logoColor=white)](https://bukkit.org)
+[<img src="https://assets.papermc.io/brand/papermc_logo.min.svg" height="20" alt="PaperMC Logo" />](https://papermc.io) [![Paper](https://img.shields.io/badge/Paper-444444?style=flat-square&logoColor=white)](https://papermc.io)
+[<img src="https://raw.githubusercontent.com/selfhst/icons/main/png/bukkit.png" height="20" alt="Bukkit Logo" />](https://bukkit.org) [![Bukkit](https://img.shields.io/badge/Bukkit-F5A623?style=flat-square&logoColor=white)](https://bukkit.org)
 
 </td>
 <td valign="top" width="33%">
 
 ### Discord
-[![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.js.org)
-[![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordpy.readthedocs.io)
+[![Discord.js](https://img.shields.io/badge/Discord.js-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.js.org)
+[![Discord.py](https://img.shields.io/badge/Discord.py-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordpy.readthedocs.io)
 
 </td>
 </tr>
@@ -68,7 +68,10 @@ I enjoy taking an idea, turning it into something that actually works, and impro
 
 ## 🚀 • Featured Projects:
 ### 🏆 ¦ Developer @ [BedTiers](https://github.com/bediers)
-A tier testing community.
+A Tier Testing Community.
+
+### 🏆 ¦ Developer @ PvP Ranked (Coming Soon)
+A New Minecraft Server
 
 <br/>
 
