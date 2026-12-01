@@ -1,6 +1,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1200&color=9900EF&center=false&vCenter=true&width=560&lines=Hi%2C+I+am+Maher+aka+MaherBtw!;Discord+Bot+Developer;Minecraft+Plugin+Developer;System+Administrator" alt="typing header" />
 
-[![EUMHR](https://img.shields.io/badge/EUMHR-9900EF?style=flat&logo=github&logoColor=white)](https://github.com/EUMHR) [![Profile Views](https://komarev.com/ghpvc/?username=EUMHR&color=9900EF&style=flat-square&label=views)](https://github.com/EUMHR)
+[![MaherBtw](https://img.shields.io/badge/MaherBtw-9900EF?style=flat&logo=github&logoColor=white)](https://github.com/MaherBtw) [![Profile Views](https://komarev.com/ghpvc/?username=MaherBtw&color=9900EF&style=flat-square&label=views)](https://github.com/MaherBtw)
 <br/>
 
 Developer and system administrator building things for the Minecraft and Discord communities. I write plugins, bots, and the tools around them, and I'm always looking for something new to try in these ecosystems.
@@ -16,7 +16,7 @@ I enjoy taking an idea, turning it into something that actually works, and impro
 
 **System Administrator** → running and managing game servers through [Pterodactyl](https://pterodactyl.io) panel.
 
-**C++** → just getting started, learning by building.
+**Web Development** → websites and dashboards built with HTML and CSS.
 <br/>
 
 ## 💻 • Technologies & Skills:
@@ -28,7 +28,8 @@ I enjoy taking an idea, turning it into something that actually works, and impro
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org)
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
-[![C++](https://img.shields.io/badge/C%2B%2B_(Beginner)-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 </td>
 <td valign="top" width="33%">
@@ -59,7 +60,6 @@ I enjoy taking an idea, turning it into something that actually works, and impro
 ### Tools
 [![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)](https://www.jetbrains.com/pycharm/)
 [![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)](https://www.jetbrains.com/idea/)
-[![CLion](https://img.shields.io/badge/CLion-000000?style=flat-square&logo=clion&logoColor=white)](https://www.jetbrains.com/clion/)
 
 </td>
 </tr>
